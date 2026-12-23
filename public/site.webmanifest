@@ -1,0 +1,17 @@
+{
+  "name": "SetuPay — Multi-Merchant UPI Gateway",
+  "short_name": "SetuPay",
+  "description": "Zero-commission direct-to-UPI multi-merchant payment technology gateway.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070d17",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

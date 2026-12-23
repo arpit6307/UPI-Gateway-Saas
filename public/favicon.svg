@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="spBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="52%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="spSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded 3D Emerald Squircle -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#spBg)" />
+  <rect x="3" y="3" width="58" height="28" rx="15" fill="url(#spSheen)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5" />
+
+  <!-- SetuPay Geometric Bridge Arch Mark -->
+  <path
+    d="M12 44C12 31.85 20.954 22 32 22C43.046 22 52 31.85 52 44"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M21 44C21 37.373 25.925 32 32 32C38.075 32 43 37.373 43 44"
+    fill="none"
+    stroke="#a7f3d0"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <circle cx="32" cy="44" r="4.5" fill="#ffffff" />
+
+  <!-- Direct Transfer Arrow Accent -->
+  <path
+    d="M44 13L52 21M52 13V21H44"
+    fill="none"
+    stroke="#ecfdf5"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

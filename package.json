@@ -1,0 +1,33 @@
+{
+  "name": "setupay-upi-gateway",
+  "version": "2.0.0",
+  "description": "SetuPay — Multi-Merchant Direct-to-UPI Payment Technology Gateway with Hybrid SQL + Firebase Firestore Architecture",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n API,UI -c blue,cyan \"node --watch server/index.js\" \"vite\"",
+    "dev:api": "node --watch server/index.js",
+    "dev:ui": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "migrate:firestore": "node server/scripts/migrateToFirestore.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
+    "lucide-react": "^0.542.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@vitejs/plugin-react": "^4.5.2",
+    "concurrently": "^9.1.2",
+    "rollup": "npm:@rollup/wasm-node@^4.71.1",
+    "tailwindcss": "^4.1.11",
+    "vite": "^7.0.0"
+  }
+}
